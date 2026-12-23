@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeopleConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>PeopleConnect</h1>
+    <p>Connect. Communicate. Grow.</p>
+</header>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('profile')">My Profile</button>
+    <button onclick="showSection('people')">Find People</button>
+    <button onclick="showSection('requests')">Requests</button>
+    <button onclick="showSection('chat')">Messages</button>
+</nav>
+
+<main>
+    <section id="home" class="section active">
+        <h2>Welcome to PeopleConnect!</h2>
+        <p>Meet new people and build connections.</p>
+        <h3>Your Community</h3>
+        <div id="homePeople" class="people-list"></div>
+    </section>
+
+    <section id="profile" class="section">
+        <h2>Create Your Profile</h2>
+        <input id="name" placeholder="Enter your name">
+        <input id="email" type="email" placeholder="Enter your email">
+        <input id="bio" placeholder="Write something about yourself">
+        <button onclick="saveProfile()">Save Profile</button>
+        <div id="profileResult"></div>
+    </section>
+
+    <section id="people" class="section">
+        <h2>Find People</h2>
+        <input id="search" placeholder="Search people..."
+               oninput="searchPeople()">
+        <div id="peopleList" class="people-list"></div>
+    </section>
+
+    <section id="requests" class="section">
+        <h2>Connection Requests</h2>
+        <div id="requestList"></div>
+    </section>
+
+    <section id="chat" class="section">
+        <h2>Messages</h2>
+        <select id="chatPerson">
+            <option value="">Select a person</option>
+        </select>
+        <div id="messages"></div>
+        <input id="messageInput" placeholder="Write a message...">
+        <button onclick="sendMessage()">Send</button>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 PeopleConnect | Made for connecting people</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
